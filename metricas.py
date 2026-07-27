@@ -47,7 +47,7 @@ class RecopiladorMetricas:
         with open(archivo_path, "w") as f:
             json.dump(datos, f, indent=2)
         
-        print(f"✅ Métricas guardadas en: {archivo_path}")
+        print(f"Métricas guardadas en: {archivo_path}")
 
 
 # Función auxiliar para usar en el bucle principal
